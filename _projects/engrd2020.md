@@ -14,7 +14,7 @@ Symmetric 6 panel Pratt truss using aluminum segments.
 
 ## 2. Idea Sketches
 
-![Initial sketches](/assets/images/sketch.png)
+![Initial sketches]({{ "/assets/images/sketch.png" | relative_url }})
 
 - 6 panel Warren truss vs 6 panel Pratt truss
 - The 6 panel Pratt truss has steeper angles to it, which means it will create tension under downward load, avoiding buckling
@@ -23,7 +23,7 @@ Symmetric 6 panel Pratt truss using aluminum segments.
 
 ## 3. Picked Design
 
-![Dimensioned truss drawing](/assets/images/dimensions.png)
+![Dimensioned truss drawing]({{ "/assets/images/dimensions.png" | relative_url }})
 
 - L - 12 m (each 2m), h = 2.4m, w = 2m
 - Diagonal L - sqrt(2.0^2 + 2.4^2) = 3.12m
@@ -31,7 +31,7 @@ Symmetric 6 panel Pratt truss using aluminum segments.
 
 ## 4. FBD
 
-![Free-body diagrams](/assets/images/fbd.png)
+![Free-body diagrams]({{ "/assets/images/fbd.png" | relative_url }})
 
 - 30 kN total load - 15 kN per truss, split 3.0 kN at each bottom joint (H-L)
 - Added 0.2 kN for each due to self-weight. 3.0 kN + 0.2 kN = 3.2 kN
@@ -92,6 +92,6 @@ Deflection = 241,120 / ((70 x 10^9) * (8.96 x 10^-4)) = 0.00384 m = 3.84mm < 25m
 
 ## 10. Final Design Drawing
 
-![Final design drawing](/assets/images/final_design.png)
+![Final design drawing]({{ "/assets/images/final_design.png" | relative_url }})
 
 - Addition: X shape connects the 2 trusses at the top
