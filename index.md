@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Hi, I'm studying an Independent Major at Cornell University, specifically in Electrical Computer Engineering and Project Management. I'm looking for new opportunities to learn what I love most and grow as an engineer, perhaps landing a job.
