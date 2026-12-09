@@ -44,11 +44,6 @@ I'm studying an Independent Major in Electrical Computer Engineering and Project
 
 ---
 
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
----
-
 ## Extracurricular Activities
 - Member of a club or project team  
 Communications and Media Chair of Music Lovers Club
