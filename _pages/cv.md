@@ -11,37 +11,36 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I'm studying an Independent Major in Electrical Computer Engineering and Project Management. Hoping to gain more experience and learn.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Independent Major - ECE | Project Management*  
+  Graduation: May, 2027
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Tools & Software:** Salesforce, Certinia PSA, Azure DevOps, Salesforce CLI, Git/GitHub, VS Code, Jira, Confluence, Bryntum Grid, Telnyx API, WebSockets
+- **Programming:** JavaScript, TypeScript, Python, C++, Apex, SQL/SOQL, HTML/CSS, React, Next.js, Node.js, Lightning Web Components (LWC)
 
 ---
 
 ## Projects
-- **Project title**:  
+- **ENGRD 2020 Portfolio Project**:  
   *One line about what it was*  
-  - What you did  
-  - What came of it  
+  - Proposed suitable truss config
+  - Practiced knowledge in statics and mechanics of solids
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **Syska Hennessy, IS Intern**  
+  Summer 2026
+  - Information Systems
+  - Experience in DevOps, working in team, handling company data
 
 ---
 
@@ -52,7 +51,7 @@ One or two sentences: what you are studying, and what you are looking for next.
 
 ## Extracurricular Activities
 - Member of a club or project team  
-
+Communications and Media Chair of Music Lovers Club
 ---
 
 ## References
